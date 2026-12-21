@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Nočni arhiv</title>
+  <meta name="description" content="Piši Nočnemu arhivu v Škofjo Loko in nam povej, kaj se je v mestu zgodilo ali slišalo ponoči.">
+  <meta name="author" content="Nika Frelih">
+  <meta property="og:title" content="Kontakt | Nočni arhiv">
+  <meta property="og:description" content="Piši Nočnemu arhivu v Škofjo Loko in nam povej, kaj se je v mestu zgodilo ali slišalo ponoči.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+<div class="list">
+
+<header class="glava">
+  <a class="logo" href="index.html">
+    <svg viewBox="0 0 48 38" aria-hidden="true"><path d="M5 10V3h14l3 7z" fill="none" stroke="#181818" stroke-width="2"/><path d="M0 10h48v28H0z" fill="#181818"/><path d="M14 18a10 10 0 0 0 20 0a11.5 11.5 0 0 1-20 0z" fill="#f5f5f3"/></svg>
+    nočni arhiv
+  </a>
+  <nav class="meni" aria-label="Glavni meni">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="preference.html">Preference</a>
+    <a class="trenutna" aria-current="page" href="kontakt.html">Kontakt</a>
+  </nav>
+</header>
+
+<main>
+<section class="naslovnica brez-fotografije">
+  <figure class="foto foto-kot trg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%C5%A0kofja_Loka_at_night_with_church_tower_in_background_-_panoramio.jpg/960px-%C5%A0kofja_Loka_at_night_with_church_tower_in_background_-_panoramio.jpg" alt="Mestni trg v Škofji Loki ponoči"></figure>
+  <div class="okvir"></div>
+
+  <h1><span class="obris">Ne spiš?</span> <span>Piši Nočnemu</span> <span>arhivu</span></h1>
+
+  <p class="opis"><strong>Škofja Loka</strong> Povej nam, kaj se ti je zgodilo ali kaj se je slišalo ponoči. Gumb Pošlji odpre tvoj poštni program s pripravljenim sporočilom.</p>
+
+  <form class="plosca vogali obrazec" action="mailto:nocni.arhiv@example.com?subject=Sporočilo%20za%20Nočni%20arhiv" method="post" enctype="text/plain">
+    <label for="ime">Ime (obvezno)</label>
+    <input type="text" id="ime" name="ime" autocomplete="name" required>
+    <label for="eposta">E-pošta (obvezno)</label>
+    <input type="email" id="eposta" name="eposta" autocomplete="email" required>
+    <label for="sporocilo">Sporočilo</label>
+    <textarea id="sporocilo" name="sporocilo" rows="4"></textarea>
+    <button class="gumb" type="submit">Pošlji</button>
+  </form>
+</section>
+</main>
+
+<footer class="noga">
+  <p><strong>Nočni arhiv</strong><br>Škofja Loka, Slovenija<br><a href="mailto:nocni.arhiv@example.com">nocni.arhiv@example.com</a></p>
+  <p>Avtorica strani<br><span class="podpis">Nika Frelih</span></p>
+  <p class="viri">Fotografije, obrezane in posvetljene, z Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:%C5%A0kofja_Loka_at_night_with_church_tower_in_background_-_panoramio.jpg">Mestni trg</a>, marjan.savli, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Loka_Castle_by_night_(22783232240).jpg">Loški grad</a>, Vidar Karlsen, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Town_%C5%A0kofa_Loka_behind_Lubnik_picture_by_night_november_2009.jpg">Lubnik</a>, Tomaz1973, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>.</p>
+</footer>
+
+</div>
+</body>
+</html>
