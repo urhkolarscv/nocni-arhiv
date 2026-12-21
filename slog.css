@@ -1,0 +1,40 @@
+/* Nočni arhiv, Škofja Loka. Avtorica: Nika Frelih */
+
+/* 1. Barve, pisava, okvir */
+:root {
+  --rob: #e4e4e4;
+  --papir: #f5f5f3;
+  --crna: #181818;
+  --oranzna: #e15422;
+  --modra: #091fe2;
+  --tla: #efe7e1;
+  --crta: 1px solid var(--crna);
+  --drobno: max(12px, 1.12cqw);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  padding: 2.2vw;
+  background: var(--rob);
+  color: var(--crna);
+  font-family: Archivo, "Arial Narrow", Arial, sans-serif;
+  font-stretch: 75%;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* Vse mere na strani so v cqw, zato se razmerja ohranijo na vsaki širini. */
+.list {
+  container-type: inline-size;
+  position: relative;
+  overflow: clip;
+  background: var(--papir);
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--modra); outline-offset: 3px; }
