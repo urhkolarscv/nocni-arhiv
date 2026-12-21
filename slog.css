@@ -38,3 +38,75 @@ body {
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--modra); outline-offset: 3px; }
+
+/* 2. Glava, meni, noga */
+.glava {
+  position: absolute;
+  z-index: 5;
+  inset: 0 0 auto;
+  height: 9.4cqw;
+}
+
+.logo {
+  position: absolute;
+  top: 4.7cqw;
+  left: 50%;
+  display: flex;
+  align-items: flex-end;
+  gap: .5cqw;
+  transform: translateX(-50%);
+  font-size: 2.05cqw;
+  font-weight: 700;
+  font-stretch: 112%;
+  line-height: 1;
+  letter-spacing: -.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo svg { width: 3.5cqw; }
+
+.meni {
+  position: absolute;
+  top: 5.2cqw;
+  right: 3.9cqw;
+  display: flex;
+  gap: 1.7cqw;
+}
+
+.meni a {
+  padding: .4cqw 0;
+  font-size: var(--drobno);
+  font-weight: 700;
+  font-stretch: 65%;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.meni a:hover { color: var(--oranzna); }
+
+/* Dve črti iz vzorca označujeta stran, na kateri si. */
+.meni .trenutna::after {
+  content: "";
+  display: inline-block;
+  width: 2.2cqw;
+  height: max(7px, .55cqw);
+  margin-left: .7cqw;
+  border: solid currentColor;
+  border-width: 2px 0;
+  vertical-align: .05em;
+}
+
+.noga {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 3cqw;
+  margin: 0 2.5cqw 2.2cqw 2.8cqw;
+  padding: 2.4cqw;
+  border: var(--crta);
+  font-size: 15px;
+}
+
+.noga p { margin: 0; }
+.noga .podpis { font-size: 22px; font-weight: 750; font-stretch: 62%; line-height: 1.1; text-transform: uppercase; }
+.noga .viri { font-size: 13px; }
