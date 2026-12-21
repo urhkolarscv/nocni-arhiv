@@ -387,3 +387,71 @@ h3 { font-size: max(24px, 2.2cqw); line-height: 1; letter-spacing: -.01em; }
 
 .obrazec textarea { flex: 1; min-height: 5cqw; resize: vertical; }
 .obrazec .gumb { position: static; align-self: flex-end; padding-inline: 2.4cqw; }
+
+/* 8. Ozki zasloni: en stolpec, meni ostane v celoti viden */
+@media (max-width: 940px) {
+  body { padding: 10px; font-size: 17px; }
+
+  .glava { position: relative; height: auto; padding-top: 28px; }
+  .logo { position: static; justify-content: center; gap: 8px; transform: none; font-size: 25px; }
+  .logo svg { width: 40px; }
+
+  .meni {
+    position: static;
+    justify-content: space-between;
+    gap: 4px;
+    margin: 18px 14px 0;
+    border: var(--crta);
+    background: var(--papir);
+  }
+
+  .meni a { flex: 1 1 auto; padding: 13px 4px; font-size: 14px; text-align: center; }
+  .meni .trenutna { background: var(--crna); color: var(--papir); }
+  .meni .trenutna::after { display: none; }
+
+  .naslovnica { height: auto; padding: 0 14px 14px; }
+  .okvir { inset: 14px; }
+
+  h1 { position: relative; top: auto; left: auto; margin: 13cqw 0 0 10px; font-size: 14.6cqw; }
+  .foto-kot { top: 1cqw; left: 4cqw; width: 40cqw; height: 22cqw; }
+  .foto-spodaj { top: auto; right: 7cqw; bottom: calc(100cqw + 14px); left: auto; width: 35cqw; height: 42cqw; }
+
+  .opis { position: relative; top: auto; left: auto; width: 42cqw; min-height: 48cqw; margin: 7cqw 0 6cqw 10px; font-size: 16px; }
+  .brez-fotografije .opis { width: auto; min-height: 0; margin-right: 10px; }
+  .listaj, .pisi, .iskre { display: none; }
+
+  .plosca { position: relative; inset: auto; width: 100%; height: 92cqw; }
+  .plosca .oznaka, .plosca .gumb { bottom: 14px; }
+  .plosca .oznaka { left: 14px; }
+  .plosca .gumb { right: 14px; }
+  .oznaka, .gumb { padding: 11px 14px; font-size: 14px; }
+  .vogali::before, .vogali::after { left: -5px; right: -5px; height: 10px; background-size: 10px 100%; }
+  .vogali::before { top: -5px; }
+  .vogali::after { bottom: -5px; }
+
+  .znacka { top: auto; bottom: 82cqw; left: 7cqw; width: 22cqw; }
+
+  .odsek, .noga { margin: 14px; }
+  h2 { font-size: 11.5cqw; }
+  .pot, .noga { grid-template-columns: 1fr; }
+  .pot-besedilo { padding: 32px 18px; }
+  .koraki { margin: 24px 0; }
+  .koraki li { grid-template-columns: 38px 1fr; padding: 16px 0; }
+  .pot-slika { min-height: 70cqw; border-top: var(--crta); border-left: 0; }
+
+  .vrstica { grid-template-columns: 1fr; gap: 14px; padding: 28px 18px; }
+  .vrstica p { font-size: 17px; }
+
+  .izbire { grid-template-columns: 1fr; }
+  .izbira { padding: 24px 18px 28px; }
+  .izbira + .izbira { border-top: var(--crta); border-left: 0; }
+  .izbira svg { height: 44cqw; margin-bottom: 20px; }
+  .poziv { flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px 18px; }
+
+  .obrazec { height: auto; gap: 6px; padding: 24px 18px; }
+  .obrazec input, .obrazec textarea { margin-bottom: 14px; padding: 12px; }
+  .obrazec textarea { flex: none; min-height: 140px; }
+  .obrazec .gumb { padding-inline: 28px; }
+
+  .noga { gap: 18px; padding: 22px 18px; }
+}
